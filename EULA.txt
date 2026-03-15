@@ -1,0 +1,146 @@
+================================================================================
+  END USER LICENSE AGREEMENT (EULA)
+  DeckOS 1 — Uni Scratch Edition
+  © 2025 Potogon Ltd. All rights reserved.
+================================================================================
+
+PLEASE READ THIS END USER LICENSE AGREEMENT ("AGREEMENT") CAREFULLY BEFORE
+INSTALLING, COPYING, OR USING DECKOS 1 ("THE SOFTWARE"). BY INSTALLING OR
+USING THE SOFTWARE, YOU AGREE TO BE BOUND BY THE TERMS OF THIS AGREEMENT.
+IF YOU DO NOT AGREE, DO NOT INSTALL OR USE THE SOFTWARE.
+
+────────────────────────────────────────────────────────────────────────────────
+1. GRANT OF LICENSE
+────────────────────────────────────────────────────────────────────────────────
+
+Potogon Ltd. ("Licensor") grants you ("End User") a personal, non-exclusive,
+non-transferable, revocable license to install and use DeckOS 1 — Uni Scratch
+Edition on devices you own or control, solely for personal or educational
+purposes. This license does not grant you any rights to the source code,
+intellectual property, branding, or underlying systems of DeckOS.
+
+────────────────────────────────────────────────────────────────────────────────
+2. PERMITTED USES
+────────────────────────────────────────────────────────────────────────────────
+
+You MAY:
+  (a) Install and run DeckOS 1 on your personal device(s).
+  (b) Make one (1) backup copy of the software for archival purposes.
+  (c) Use DeckOS 1 for personal, educational, or demonstration purposes.
+  (d) Extend or modify the software for personal, non-commercial use only,
+      provided you do not redistribute modified versions.
+
+────────────────────────────────────────────────────────────────────────────────
+3. RESTRICTIONS
+────────────────────────────────────────────────────────────────────────────────
+
+You MAY NOT:
+  (a) Copy, distribute, sell, sublicense, rent, lease, or transfer the
+      software or any portion of it to any third party.
+  (b) Remove, alter, or obscure any copyright notices, trademarks, or
+      branding contained in the software.
+  (c) Reverse engineer, decompile, disassemble, or attempt to derive the
+      source code of the software except as permitted by applicable law.
+  (d) Use the software or any portion of it for commercial purposes without
+      prior written consent from Potogon Ltd.
+  (e) Use the DeckOS name, logo, or branding in any product, service, or
+      publication without explicit written permission from Potogon Ltd.
+  (f) Deploy DeckOS 1 in any production environment for commercial services.
+
+────────────────────────────────────────────────────────────────────────────────
+4. INTELLECTUAL PROPERTY
+────────────────────────────────────────────────────────────────────────────────
+
+DeckOS 1, including its name, logos, visual design, source code, compiled
+binaries, documentation, and all associated assets, is the exclusive
+intellectual property of Potogon Ltd. All rights not expressly granted in
+this Agreement are reserved by Potogon Ltd.
+
+The "DeckOS" name and the DeckOS DOS-ball logo are trademarks of Potogon Ltd.
+Unauthorised use of these trademarks is strictly prohibited.
+
+────────────────────────────────────────────────────────────────────────────────
+5. USER DATA AND PRIVACY
+────────────────────────────────────────────────────────────────────────────────
+
+DeckOS 1 stores user preferences, installation settings, and text editor files
+locally on your device using your browser's local storage (System168 save
+directory). No personal data is transmitted to Potogon Ltd. or any third party
+by the software itself. Potogon Ltd. is not responsible for data stored locally
+by the End User.
+
+────────────────────────────────────────────────────────────────────────────────
+6. DISCLAIMER OF WARRANTIES
+────────────────────────────────────────────────────────────────────────────────
+
+THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. POTOGON LTD. DOES NOT
+WARRANT THAT THE SOFTWARE WILL MEET YOUR REQUIREMENTS, OPERATE WITHOUT
+INTERRUPTION, OR BE FREE FROM ERRORS OR DEFECTS.
+
+────────────────────────────────────────────────────────────────────────────────
+7. LIMITATION OF LIABILITY
+────────────────────────────────────────────────────────────────────────────────
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, POTOGON LTD. SHALL NOT BE
+LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE
+DAMAGES ARISING OUT OF OR RELATED TO YOUR USE OF OR INABILITY TO USE THE
+SOFTWARE, EVEN IF POTOGON LTD. HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH
+DAMAGES. POTOGON LTD.'S TOTAL LIABILITY UNDER THIS AGREEMENT SHALL NOT EXCEED
+THE AMOUNT YOU PAID FOR THE SOFTWARE (IF ANY).
+
+────────────────────────────────────────────────────────────────────────────────
+8. TERMINATION
+────────────────────────────────────────────────────────────────────────────────
+
+This Agreement is effective until terminated. Your rights under this Agreement
+will terminate automatically without notice from Potogon Ltd. if you fail to
+comply with any term of this Agreement. Upon termination, you must immediately
+cease all use of the software and destroy all copies in your possession.
+
+────────────────────────────────────────────────────────────────────────────────
+9. UPDATES AND MODIFICATIONS
+────────────────────────────────────────────────────────────────────────────────
+
+Potogon Ltd. reserves the right to update, modify, or discontinue DeckOS 1 at
+any time without notice. This Agreement applies to all updates and modifications
+unless a separate license agreement is provided with such updates.
+
+────────────────────────────────────────────────────────────────────────────────
+10. GOVERNING LAW
+────────────────────────────────────────────────────────────────────────────────
+
+This Agreement shall be governed by and construed in accordance with the laws
+of England and Wales, without regard to conflict of law provisions. Any disputes
+arising from this Agreement shall be subject to the exclusive jurisdiction of
+the courts of England and Wales.
+
+────────────────────────────────────────────────────────────────────────────────
+11. ENTIRE AGREEMENT
+────────────────────────────────────────────────────────────────────────────────
+
+This Agreement constitutes the entire agreement between you and Potogon Ltd.
+regarding the software and supersedes all prior agreements, representations,
+or understandings. If any provision of this Agreement is found to be
+unenforceable, the remaining provisions shall continue in full force.
+
+────────────────────────────────────────────────────────────────────────────────
+12. CONTACT
+────────────────────────────────────────────────────────────────────────────────
+
+For licensing enquiries, permissions, or support, please contact:
+
+  Potogon Ltd.
+  Email : support@potogon.com
+  Web   : https://www.potogon.com
+  Product: DeckOS 1 — Uni Scratch Edition
+
+================================================================================
+  By installing or using DeckOS 1, you acknowledge that you have read,
+  understood, and agreed to be bound by the terms of this EULA.
+================================================================================
+
+  DeckOS 1 — Uni Scratch Edition
+  EULA Version 1.0 | Issued: March 2025
+  © 2025 Potogon Ltd. All rights reserved.

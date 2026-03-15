@@ -1,0 +1,128 @@
+================================================================================
+  SOFTWARE LICENSE
+  DeckOS 1 — Uni Scratch Edition
+  © 2025 Potogon Ltd. All rights reserved.
+================================================================================
+
+DECKOS PROPRIETARY SOFTWARE LICENSE
+Version 1.0 — March 2025
+
+────────────────────────────────────────────────────────────────────────────────
+LICENSE SUMMARY
+────────────────────────────────────────────────────────────────────────────────
+
+  Software   : DeckOS 1 — Uni Scratch Edition
+  Type       : Proprietary / Freeware (Personal Use)
+  Version    : 1.0.0
+  Build      : 2025.03.10
+  Publisher  : Potogon Ltd.
+  Copyright  : © 2025 Potogon Ltd. All rights reserved.
+
+────────────────────────────────────────────────────────────────────────────────
+OWNERSHIP
+────────────────────────────────────────────────────────────────────────────────
+
+DeckOS 1 and all associated files, binaries, assets, documentation, branding,
+and intellectual property are the exclusive property of Potogon Ltd.
+
+All rights not expressly granted herein are reserved.
+
+────────────────────────────────────────────────────────────────────────────────
+PERMISSIONS
+────────────────────────────────────────────────────────────────────────────────
+
+  ✔  Personal, non-commercial use and installation
+  ✔  Use in educational or demonstration settings
+  ✔  One (1) archival backup copy
+  ✔  Personal modifications (non-redistributable)
+
+────────────────────────────────────────────────────────────────────────────────
+PROHIBITIONS
+────────────────────────────────────────────────────────────────────────────────
+
+  ✘  Commercial use, sale, or distribution of any kind
+  ✘  Redistribution (original or modified)
+  ✘  Reverse engineering or decompilation
+  ✘  Sublicensing or transfer to third parties
+  ✘  Use of DeckOS name, logo, or trademarks without permission
+  ✘  Removing copyright notices or attribution
+
+────────────────────────────────────────────────────────────────────────────────
+INCLUDED COMPONENTS AND THIRD-PARTY NOTICES
+────────────────────────────────────────────────────────────────────────────────
+
+DeckOS 1 incorporates the following third-party resources under their respective
+licenses. Potogon Ltd. acknowledges these contributions:
+
+  ┌─────────────────────────────────────────────────────────────────────────┐
+  │ Component          │ Source              │ License                      │
+  ├─────────────────────────────────────────────────────────────────────────┤
+  │ Nunito Font        │ Google Fonts        │ SIL Open Font License 1.1    │
+  │                    │ Vernon Adams et al. │                              │
+  ├─────────────────────────────────────────────────────────────────────────┤
+  │ HTML Executable    │ Htmlexe.com         │ Commercial License (Builder) │
+  │ (Packaging Tool)   │                     │ Executable output: End-User  │
+  ├─────────────────────────────────────────────────────────────────────────┤
+  │ System Icons       │ Unicode/Emoji Std.  │ Free Use                     │
+  ├─────────────────────────────────────────────────────────────────────────┤
+  │ Wallpaper Asset    │ PadGens v1          │ Potogon Ltd. Internal Asset  │
+  └─────────────────────────────────────────────────────────────────────────┘
+
+  Nunito Open Font License:
+  Copyright 2022 The Nunito Project Authors. This Font Software is licensed
+  under the SIL Open Font License, Version 1.1. Full text available at:
+  https://scripts.sil.org/OFL
+
+────────────────────────────────────────────────────────────────────────────────
+SAVE DATA AND LOCAL STORAGE
+────────────────────────────────────────────────────────────────────────────────
+
+DeckOS 1 writes the following files to the local System168 directory:
+
+  System168/
+  ├── DeckOS.html           — Main application executable
+  ├── DeckOS_system.log     — System and session event log
+  ├── EULA.txt              — End User License Agreement
+  ├── LICENSE.txt           — This file
+  └── [browser localStorage]
+        Key: deckosSave     — JSON: installation state, settings,
+                               user PIN (hashed), saved notes,
+                               edition info, VFS extras
+
+  These files are created and managed by DeckOS solely for the purpose
+  of maintaining user session state and system logs. No data is transmitted
+  externally.
+
+────────────────────────────────────────────────────────────────────────────────
+LOG FILE NOTICE
+────────────────────────────────────────────────────────────────────────────────
+
+DeckOS_system.log is generated automatically by the DeckOS Log Daemon (dlogd).
+It records system boot events, driver load sequences, service starts, app
+launches, user actions (lock/sleep/shutdown), and save operations. This log
+file is for diagnostic and informational purposes only and does not contain
+any personally identifiable information beyond the username "Administrator".
+
+────────────────────────────────────────────────────────────────────────────────
+DISCLAIMER
+────────────────────────────────────────────────────────────────────────────────
+
+THIS SOFTWARE IS PROVIDED "AS IS". POTOGON LTD. MAKES NO WARRANTIES,
+EXPRESS OR IMPLIED, REGARDING THE SOFTWARE'S MERCHANTABILITY, FITNESS FOR
+A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. USE AT YOUR OWN RISK.
+
+────────────────────────────────────────────────────────────────────────────────
+CONTACT & SUPPORT
+────────────────────────────────────────────────────────────────────────────────
+
+  Publisher  : Potogon Ltd.
+  Email      : support@potogon.com
+  Website    : https://www.potogon.com
+  Product    : DeckOS 1 — Uni Scratch Edition
+  Version    : 1.0.0
+
+================================================================================
+  DeckOS 1 — Uni Scratch Edition
+  LICENSE Version 1.0 | Issued: March 2025
+  © 2025 Potogon Ltd. All rights reserved.
+================================================================================

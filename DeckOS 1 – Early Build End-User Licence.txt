@@ -1,0 +1,25 @@
+**DeckOS 1 – Early Build End-User License Agreement (EULA)**
+
+Copyright © 2026 Potogon Foundation.
+All rights reserved.
+
+DeckOS 1 is proprietary software owned by Potogon Foundation.
+
+Permission is granted to install and use this operating system for **personal or internal use only**.
+
+You may NOT:
+
+* Modify the operating system without permission
+* Reverse engineer the system
+* Redistribute copies of the software
+* Sell, rent, or sublicense the software
+* Claim the software as your own work
+* Remove or alter copyright notices
+
+**Alternatives or inspired systems may be created only with permission from Potogon Foundation and must include clear credit to the original project.**
+
+This is an early development build and may contain bugs or unfinished features.
+
+Potogon Foundation reserves the right to update, modify, or discontinue DeckOS at any time.
+
+Unauthorized distribution is strictly prohibited.
